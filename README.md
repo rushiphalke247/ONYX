@@ -63,20 +63,13 @@
 - Automated remediation suggestions
 - Code fix generation
 - False positive detection
-
-### 📊 Reporting & Compliance
-
-- Unified 6-tab security reports
-- PDF export with executive summary
-- **9 Compliance Frameworks**: OWASP, NIST, ISO27001, PCI-DSS, HIPAA, SOC2, GDPR, CIS, MITRE
-- SBOM generation (SPDX, CycloneDX)
-
 ### 🏢 Enterprise Features
 
 - Role-based access control (RBAC)
 - **Admin Dashboard** - Comprehensive system management for administrators
 - User management with role/status controls
 - Audit logging & activity monitoring
+
 - Webhook integrations
 - Real-time notifications
 - Data isolation per user/project
